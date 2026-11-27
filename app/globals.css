@@ -1,0 +1,38 @@
+/* globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens – Tailwind theme extensions are defined in tailwind.config.ts */
+:root {
+  /* Light theme */
+  --color-background: #F7F6F1;
+  --color-foreground: #10191C;
+  --color-card: #FFFFFF;
+  --color-primary: #0D5357;
+  --color-secondary: #E8F0EF;
+  --color-muted: #EFEDE4;
+  --color-muted-foreground: #5B6A6E;
+  --color-gold: #BFA02F;
+  --color-border: #E2DFD3;
+  --color-destructive: #B3261E;
+  --color-success: #1E7A4F;
+}
+
+.dark {
+  /* Dark theme */
+  --color-background: #0E1518;
+  --color-foreground: #EAF0F1;
+  --color-card: #151E22;
+  --color-primary: #62B8C4;
+  --color-secondary: #1A272C;
+  --color-muted-foreground: #9AABB0;
+  --color-gold: #D2B54A;
+  --color-border: #243238;
+}
+
+html, body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}

@@ -1,42 +1,29 @@
-# Dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
+# Node / npm artefacts
+node_modules/
+npm-debug.log
+yarn.lock
+package-lock.json
 
-# Testing
-/coverage
-/playwright-report
-/test-results
-/blob-report
+# Build artefacts
+.next/
+out/
+.vercel/
+.vercel_build_output/
 
-# Next.js
-/.next/
-/out/
-
-# Production
-/build
-
-# Misc
-.DS_Store
-*.pem
-
-# Debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Env files
-.env
-.env*.local
-
-# Vercel
-.vercel
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
-
-# Storybook
-/storybook-static
+# Environment files
 .env*
+!.env.example
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
+*.sublime-workspace
+*.sublime-project
+.vscode/
+.idea/
+
+# Miscellaneous
+*.tgz
+*.bak
+*.tmp

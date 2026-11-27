@@ -8,8 +8,16 @@ export const supabaseServerClient = () => {
     process.env.NEXT_PUBLIC_SUPABASE_URL ?? '',
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? '',
     {
-      global: {
-        headers: { cookie: cookieStore.toString() },
+      cookies: {
+        get(name) {
+          return cookieStore.get(name)?.value;
+        },
+        set(name, value, options) {
+          // placeholder for set on server if needed
+        },
+        remove(name, options) {
+          // placeholder for remove on server if needed
+        },
       },
     }
   );
