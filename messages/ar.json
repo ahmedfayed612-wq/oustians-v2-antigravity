@@ -1,0 +1,7 @@
+// messages/ar.json
+{
+  "welcome": "مرحبا بكم في Oustians V2",
+  "dashboard": "لوحة التحكم",
+  "go_to_dashboard": "الانتقال إلى لوحة التحكم",
+  "login_required": "الرجاء تسجيل الدخول للمتابعة"
+}

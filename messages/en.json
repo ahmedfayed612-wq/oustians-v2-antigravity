@@ -1,0 +1,7 @@
+// messages/en.json
+{
+  "welcome": "Welcome to Oustians V2",
+  "dashboard": "Dashboard",
+  "go_to_dashboard": "Go to Dashboard",
+  "login_required": "Please sign in to continue"
+}
